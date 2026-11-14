@@ -29,7 +29,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-mechanical-turk.png
 tags:
@@ -167,6 +167,14 @@ common:
     description: Monitor MTurk task completion rates and worker performance metrics.
   - name: AWS IAM
     description: Control requester access to the MTurk API through IAM policies and roles.
+- type: UsageTerms
+  url: terms/amazon-mechanical-turk-terms-of-service.yml
+- type: Eligibility
+  url: eligibility/amazon-mechanical-turk-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-mechanical-turk-ai-preferences.yml
+- type: DataLicense
+  url: data-license/amazon-mechanical-turk-data-license.yml
 maintainers:
 - FN: Kin Lane
   email: kin@apievangelist.com

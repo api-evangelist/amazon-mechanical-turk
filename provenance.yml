@@ -5,9 +5,18 @@ artifacts:
   agentic-access/amazon-mechanical-turk-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-mechanical-turk-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-mechanical-turk-authentication.yml:
     method: derived
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   ? collections/amazon-mechanical-turk-x-amz-target-mturkrequesterservicev20170117-acceptqualificationrequest-api.opencollection.json
   : method: unknown
     evidence: no authorship recorded
@@ -224,6 +233,12 @@ artifacts:
   ? collections/amazon-mechanical-turk-x-amz-target-mturkrequesterservicev20170117-updatequalificationtype-api.postman_collection.json
   : method: unknown
     evidence: no authorship recorded
+  data-license/amazon-mechanical-turk-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/amazon-mechanical-turk-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/amazon-mechanical-turk-accept-qualification-request-request-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -1538,7 +1553,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1605,6 +1620,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   openapi/_original/amazon-mechanical-turk-openapi-original.yaml:
@@ -1753,8 +1771,12 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/mturk-2017-01-17.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/582e55931c45b944739742a2c1620b6026dd2d13/models/mturk/service/2017-01-17/mturk-2017-01-17.json
+      (sha256 d1e0c67b6036, fetched 2026-10-28T16:05:42+00:00)
+  terms/amazon-mechanical-turk-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   vocabulary/amazon-mechanical-turk-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
