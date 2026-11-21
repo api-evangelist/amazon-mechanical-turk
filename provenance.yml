@@ -1767,9 +1767,6 @@ artifacts:
   security/amazon-mechanical-turk-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
-  sla/amazon-mechanical-turk-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   smithy/mturk-2017-01-17.json:
     method: harvested
     evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/582e55931c45b944739742a2c1620b6026dd2d13/models/mturk/service/2017-01-17/mturk-2017-01-17.json
